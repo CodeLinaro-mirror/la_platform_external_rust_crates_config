@@ -1,0 +1,5 @@
+{
+  "features": "toml,json,yaml",
+  "name-suffix": "_rust",
+  "run": true
+}
