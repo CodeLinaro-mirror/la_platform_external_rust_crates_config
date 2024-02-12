@@ -11,8 +11,9 @@
 
 [package]
 edition = "2018"
+rust-version = "1.56.0"
 name = "config"
-version = "0.13.3"
+version = "0.13.4"
 authors = ["Ryan Leckey <leckey.ryan@gmail.com>"]
 description = "Layered configuration system for Rust applications."
 homepage = "https://github.com/mehcode/config-rs"
@@ -29,7 +30,7 @@ license = "MIT/Apache-2.0"
 repository = "https://github.com/mehcode/config-rs"
 
 [dependencies.async-trait]
-version = "0.1.50"
+version = "0.1.2"
 
 [dependencies.indexmap]
 version = "1.7.0"
@@ -42,7 +43,7 @@ optional = true
 package = "json5"
 
 [dependencies.lazy_static]
-version = "1.0"
+version = "1.4"
 
 [dependencies.nom]
 version = "7"
@@ -59,10 +60,10 @@ version = "0.18"
 optional = true
 
 [dependencies.serde]
-version = "1.0.8"
+version = "1.0.99"
 
 [dependencies.serde_json]
-version = "1.0.2"
+version = "1.0.0"
 optional = true
 
 [dependencies.toml]
@@ -74,48 +75,39 @@ version = "0.4"
 optional = true
 
 [dev-dependencies.chrono]
-version = "0.4"
+version = "0.4.23"
 features = ["serde"]
 
 [dev-dependencies.float-cmp]
 version = "0.9"
 
 [dev-dependencies.futures]
-version = "0.3.15"
+version = "0.3"
 
 [dev-dependencies.glob]
 version = "0.3"
 
-[dev-dependencies.lazy_static]
-version = "1"
-
 [dev-dependencies.notify]
-version = "^4.0.0"
+version = "4.0.0"
 
 [dev-dependencies.reqwest]
-version = "0.11.10"
-
-[dev-dependencies.serde]
-version = "1.0"
+version = "0.11"
 
 [dev-dependencies.serde_derive]
-version = "1.0.8"
+version = "1.0.99"
 
 [dev-dependencies.temp-env]
 version = "0.2.0"
 
 [dev-dependencies.tokio]
-version = "1"
+version = "1.13"
 features = [
     "rt-multi-thread",
     "macros",
-    "fs",
-    "io-util",
-    "time",
 ]
 
 [dev-dependencies.warp]
-version = "=0.3.1"
+version = "=0.3.5"
 
 [features]
 default = [
